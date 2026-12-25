@@ -1,0 +1,11 @@
+{
+  "volumes": [
+    "dragonfly-mathematics",
+    "dragonfly-mathematics-2",
+    "dragonfly-mathematics-3"
+  ],
+  "active": "dragonfly-mathematics",
+  "next": "dragonfly-mathematics-2",
+  "after_next": "dragonfly-mathematics-3",
+  "limit_bytes": 1000000000
+}
