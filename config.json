@@ -1,12 +1,13 @@
 {
   "project": "Dragonfly Mathematics",
   "discipline": "Mathematics",
+  "disciplines": [
+    "Mathematics"
+  ],
+  "discipline_code": "mat3",
   "volume": 3,
   "repository": "dragonfly-mathematics-3",
-  "previous_volume": "dragonfly-mathematics-2",
-  "active_until_full": "dragonfly-mathematics",
-  "next_volume": "dragonfly-mathematics-2",
-  "after_next_volume": "dragonfly-mathematics-3",
+  "site_base": "https://andradepsa.github.io/dragonfly-mathematics-3",
   "central_source": "andradepsa/dragonfly",
   "limit_bytes": 1000000000
 }
